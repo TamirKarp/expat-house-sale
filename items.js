@@ -108,31 +108,6 @@ window.ITEMS = [
     "room": "Living room"
   },
   {
-    "id": "heavy-duty-gym-floor-tile-x6",
-    "title": "Heavy duty gym floor tile (X6)",
-    "sold": false,
-    "photos": [
-      {
-        "label": "Surface",
-        "thumb": "images/thumb/heavy-duty-gym-floor-tile-x6-surface.jpg?v=509f5698",
-        "full": "images/full/heavy-duty-gym-floor-tile-x6-surface.jpg?v=4d33a1de",
-        "w": 800,
-        "h": 600
-      },
-      {
-        "label": "Thickness",
-        "thumb": "images/thumb/heavy-duty-gym-floor-tile-x6-thickness.jpg?v=c938a43d",
-        "full": "images/full/heavy-duty-gym-floor-tile-x6-thickness.jpg?v=2c07999b",
-        "w": 800,
-        "h": 600
-      }
-    ],
-    "description": [
-      "There are six available.",
-      "Perfect for a home or outdoor spot to do your workout, protecting your flooring from heavy weights."
-    ]
-  },
-  {
     "id": "ikea-bedroom-suite-wardrobe",
     "title": "IKEA Bedroom Suite + wardrobe",
     "sold": false,
@@ -395,20 +370,6 @@ window.ITEMS = [
       }
     ],
     "room": "Bedroom"
-  },
-  {
-    "id": "kettlebells-and-barbell-weight-set",
-    "title": "Kettlebells and barbell weight set",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/kettlebells-and-barbell-weight-set.jpg?v=40cb9587",
-        "full": "images/full/kettlebells-and-barbell-weight-set.jpg?v=a02ebdbf",
-        "w": 800,
-        "h": 600
-      }
-    ]
   },
   {
     "id": "kilner-glass-set",
@@ -889,6 +850,31 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
+    "id": "heavy-duty-gym-floor-tile-x6",
+    "title": "Heavy duty gym floor tile (X6)",
+    "sold": true,
+    "photos": [
+      {
+        "label": "Surface",
+        "thumb": "images/thumb/heavy-duty-gym-floor-tile-x6-surface.jpg?v=509f5698",
+        "full": "images/full/heavy-duty-gym-floor-tile-x6-surface.jpg?v=4d33a1de",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "label": "Thickness",
+        "thumb": "images/thumb/heavy-duty-gym-floor-tile-x6-thickness.jpg?v=c938a43d",
+        "full": "images/full/heavy-duty-gym-floor-tile-x6-thickness.jpg?v=2c07999b",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "description": [
+      "There are six available.",
+      "Perfect for a home or outdoor spot to do your workout, protecting your flooring from heavy weights."
+    ]
+  },
+  {
     "id": "hisense-top-mount-refrigerator-418-litres-rt3n418nai",
     "title": "Hisense Top Mount Refrigerator 418 Litres RT3N418NAI",
     "sold": true,
@@ -927,6 +913,20 @@ window.ITEMS = [
       }
     ],
     "room": "Kitchen"
+  },
+  {
+    "id": "kettlebells-and-barbell-weight-set",
+    "title": "Kettlebells and barbell weight set",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/kettlebells-and-barbell-weight-set.jpg?v=40cb9587",
+        "full": "images/full/kettlebells-and-barbell-weight-set.jpg?v=a02ebdbf",
+        "w": 800,
+        "h": 600
+      }
+    ]
   },
   {
     "id": "large-and-medium-stainless-steel-skillets",
