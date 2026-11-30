@@ -16,21 +16,6 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
-    "id": "canon-printer",
-    "title": "Canon printer",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/canon-printer.jpg?v=880601f5",
-        "full": "images/full/canon-printer.jpg?v=82179a0c",
-        "w": 350,
-        "h": 270
-      }
-    ],
-    "room": "Living room"
-  },
-  {
     "id": "circular-mirror",
     "title": "Circular mirror",
     "sold": false,
@@ -440,21 +425,6 @@ window.ITEMS = [
     "room": "Bedroom"
   },
   {
-    "id": "large-clock",
-    "title": "Large clock",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/large-clock.jpg?v=21ed96ca",
-        "full": "images/full/large-clock.jpg?v=f5a316f5",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "room": "Living room"
-  },
-  {
     "id": "large-dinner-bowls-x8",
     "title": "Large Dinner Bowls (X8)",
     "sold": false,
@@ -483,6 +453,38 @@ window.ITEMS = [
       }
     ],
     "room": "Kitchen"
+  },
+  {
+    "id": "one-maxi-cosi-titan-pro-i-size-car-seat",
+    "title": "One Maxi Cosi Titan Pro i-size car seat",
+    "sold": false,
+    "photos": [
+      {
+        "label": "Front",
+        "thumb": "images/thumb/one-maxi-cosi-titan-pro-i-size-car-seat-front.jpg?v=635842f6",
+        "full": "images/full/one-maxi-cosi-titan-pro-i-size-car-seat-front.jpg?v=b1abc040",
+        "w": 600,
+        "h": 800
+      },
+      {
+        "label": "Rear",
+        "thumb": "images/thumb/one-maxi-cosi-titan-pro-i-size-car-seat-rear.jpg?v=c2721803",
+        "full": "images/full/one-maxi-cosi-titan-pro-i-size-car-seat-rear.jpg?v=b902dbff",
+        "w": 600,
+        "h": 800
+      },
+      {
+        "label": "Side",
+        "thumb": "images/thumb/one-maxi-cosi-titan-pro-i-size-car-seat-side.jpg?v=8386fc9f",
+        "full": "images/full/one-maxi-cosi-titan-pro-i-size-car-seat-side.jpg?v=ff7137dc",
+        "w": 600,
+        "h": 800
+      }
+    ],
+    "description": [
+      "One seat is still available. The other has been sold.",
+      "i-Size seat for children from 76 to 150 cm tall."
+    ]
   },
   {
     "id": "rose-wood-and-cast-iron-bed-from-luckys-in-2025",
@@ -714,45 +716,6 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
-    "id": "two-maxi-cosi-titan-pro-i-size-car-seats",
-    "title": "Two Maxi Cosi Titan Pro i-size car seats",
-    "sold": false,
-    "photos": [
-      {
-        "label": "Both seats",
-        "thumb": "images/thumb/two-maxi-cosi-titan-pro-i-size-car-seats-both-seats.jpg?v=68d3fe08",
-        "full": "images/full/two-maxi-cosi-titan-pro-i-size-car-seats-both-seats.jpg?v=93b44f82",
-        "w": 800,
-        "h": 600
-      },
-      {
-        "label": "Front",
-        "thumb": "images/thumb/two-maxi-cosi-titan-pro-i-size-car-seats-front.jpg?v=635842f6",
-        "full": "images/full/two-maxi-cosi-titan-pro-i-size-car-seats-front.jpg?v=b1abc040",
-        "w": 600,
-        "h": 800
-      },
-      {
-        "label": "Rear",
-        "thumb": "images/thumb/two-maxi-cosi-titan-pro-i-size-car-seats-rear.jpg?v=c2721803",
-        "full": "images/full/two-maxi-cosi-titan-pro-i-size-car-seats-rear.jpg?v=b902dbff",
-        "w": 600,
-        "h": 800
-      },
-      {
-        "label": "Side",
-        "thumb": "images/thumb/two-maxi-cosi-titan-pro-i-size-car-seats-side.jpg?v=8386fc9f",
-        "full": "images/full/two-maxi-cosi-titan-pro-i-size-car-seats-side.jpg?v=ff7137dc",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "description": [
-      "Both seats are available.",
-      "i-Size seats for children from 76 to 150 cm tall."
-    ]
-  },
-  {
     "id": "wooden-dining-table",
     "title": "Wooden dining table",
     "sold": false,
@@ -769,6 +732,21 @@ window.ITEMS = [
       "Dining table with cover. Chairs not included."
     ],
     "room": "Kitchen"
+  },
+  {
+    "id": "canon-printer",
+    "title": "Canon printer",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/canon-printer.jpg?v=880601f5",
+        "full": "images/full/canon-printer.jpg?v=82179a0c",
+        "w": 350,
+        "h": 270
+      }
+    ],
+    "room": "Living room"
   },
   {
     "id": "heavy-duty-gym-floor-tile-x6",
@@ -863,6 +841,21 @@ window.ITEMS = [
       }
     ],
     "room": "Kitchen"
+  },
+  {
+    "id": "large-clock",
+    "title": "Large clock",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/large-clock.jpg?v=21ed96ca",
+        "full": "images/full/large-clock.jpg?v=f5a316f5",
+        "w": 600,
+        "h": 800
+      }
+    ],
+    "room": "Living room"
   },
   {
     "id": "large-rimmed-dinner-plates-x4",
