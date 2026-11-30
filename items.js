@@ -546,21 +546,6 @@ window.ITEMS = [
     ]
   },
   {
-    "id": "siemens-62-inch-curved-tv",
-    "title": "Siemens 62 inch curved TV",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/siemens-62-inch-curved-tv.jpg?v=3ee381be",
-        "full": "images/full/siemens-62-inch-curved-tv.jpg?v=e2b5fd37",
-        "w": 800,
-        "h": 600
-      }
-    ],
-    "room": "Living room"
-  },
-  {
     "id": "small-bowls-x8",
     "title": "Small Bowls (X8)",
     "sold": false,
@@ -965,6 +950,21 @@ window.ITEMS = [
       "w": 800,
       "h": 533
     }
+  },
+  {
+    "id": "siemens-62-inch-curved-tv",
+    "title": "Siemens 62 inch curved TV",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/siemens-62-inch-curved-tv.jpg?v=3ee381be",
+        "full": "images/full/siemens-62-inch-curved-tv.jpg?v=e2b5fd37",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "room": "Living room"
   },
   {
     "id": "sofa-suite",
