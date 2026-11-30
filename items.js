@@ -485,20 +485,6 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
-    "id": "large-studio-mirror",
-    "title": "Large studio mirror",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/large-studio-mirror.jpg?v=a30f2dcd",
-        "full": "images/full/large-studio-mirror.jpg?v=a5ffa2a0",
-        "w": 600,
-        "h": 800
-      }
-    ]
-  },
-  {
     "id": "rose-wood-and-cast-iron-bed-from-luckys-in-2025",
     "title": "Rose wood and cast iron bed from Luckys in 2025",
     "sold": false,
@@ -603,31 +589,6 @@ window.ITEMS = [
       }
     ],
     "room": "Bedroom"
-  },
-  {
-    "id": "sofa-suite",
-    "title": "Sofa suite",
-    "sold": false,
-    "photos": [
-      {
-        "label": "Full sofa",
-        "thumb": "images/thumb/sofa-suite-full-sofa.jpg?v=1e160844",
-        "full": "images/full/sofa-suite-full-sofa.jpg?v=81d5ab8a",
-        "w": 800,
-        "h": 450
-      },
-      {
-        "label": "Ottoman",
-        "thumb": "images/thumb/sofa-suite-ottoman.jpg?v=97bb7adb",
-        "full": "images/full/sofa-suite-ottoman.jpg?v=16259991",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "description": [
-      "Sofa with ottoman. The coffee table and armchair in the photo are not included."
-    ],
-    "room": "Living room"
   },
   {
     "id": "steam-iron",
@@ -807,31 +768,6 @@ window.ITEMS = [
     ]
   },
   {
-    "id": "vacuum-cleaner",
-    "title": "Vacuum cleaner",
-    "sold": false,
-    "photos": [
-      {
-        "label": "Close up",
-        "thumb": "images/thumb/vacuum-cleaner-close-up.jpg?v=44dd364b",
-        "full": "images/full/vacuum-cleaner-close-up.jpg?v=fb843173",
-        "w": 800,
-        "h": 600
-      },
-      {
-        "label": "Full set",
-        "thumb": "images/thumb/vacuum-cleaner-full-set.jpg?v=c74870fa",
-        "full": "images/full/vacuum-cleaner-full-set.jpg?v=70ef3075",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "description": [
-      "Black+Decker vacuum cleaner, 1600W max input power.",
-      "Comes with the hose, floor head, brush and crevice tool."
-    ]
-  },
-  {
     "id": "wooden-dining-table",
     "title": "Wooden dining table",
     "sold": false,
@@ -959,6 +895,20 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
+    "id": "large-studio-mirror",
+    "title": "Large studio mirror",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/large-studio-mirror.jpg?v=a30f2dcd",
+        "full": "images/full/large-studio-mirror.jpg?v=a5ffa2a0",
+        "w": 600,
+        "h": 800
+      }
+    ]
+  },
+  {
     "id": "porcelain-set",
     "title": "Porcelain set",
     "sold": true,
@@ -1017,6 +967,31 @@ window.ITEMS = [
     }
   },
   {
+    "id": "sofa-suite",
+    "title": "Sofa suite",
+    "sold": true,
+    "photos": [
+      {
+        "label": "Full sofa",
+        "thumb": "images/thumb/sofa-suite-full-sofa.jpg?v=1e160844",
+        "full": "images/full/sofa-suite-full-sofa.jpg?v=81d5ab8a",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "label": "Ottoman",
+        "thumb": "images/thumb/sofa-suite-ottoman.jpg?v=97bb7adb",
+        "full": "images/full/sofa-suite-ottoman.jpg?v=16259991",
+        "w": 600,
+        "h": 800
+      }
+    ],
+    "description": [
+      "Sofa with ottoman. The coffee table and armchair in the photo are not included."
+    ],
+    "room": "Living room"
+  },
+  {
     "id": "table-lamp-flower-design",
     "title": "Table lamp flower design",
     "sold": true,
@@ -1030,6 +1005,31 @@ window.ITEMS = [
       }
     ],
     "room": "Bedroom"
+  },
+  {
+    "id": "vacuum-cleaner",
+    "title": "Vacuum cleaner",
+    "sold": true,
+    "photos": [
+      {
+        "label": "Close up",
+        "thumb": "images/thumb/vacuum-cleaner-close-up.jpg?v=44dd364b",
+        "full": "images/full/vacuum-cleaner-close-up.jpg?v=fb843173",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "label": "Full set",
+        "thumb": "images/thumb/vacuum-cleaner-full-set.jpg?v=c74870fa",
+        "full": "images/full/vacuum-cleaner-full-set.jpg?v=70ef3075",
+        "w": 600,
+        "h": 800
+      }
+    ],
+    "description": [
+      "Black+Decker vacuum cleaner, 1600W max input power.",
+      "Comes with the hose, floor head, brush and crevice tool."
+    ]
   },
   {
     "id": "wooden-coffee-table",
