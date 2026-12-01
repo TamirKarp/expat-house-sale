@@ -96,12 +96,6 @@
         ]
       },
       {
-        "title": "2 x MALM",
-        "items": [
-          "Chest of 2 drawers, white, 40x55 cm"
-        ]
-      },
-      {
         "title": "MALM",
         "items": [
           "Bed frame, high, white/Luröy, 160x200 cm"
@@ -179,7 +173,7 @@
       "Size: 93 x 91 cm."
     ]
   },
-  "Stools - height adjustable (six available)": {
+  "Stools - height adjustable (five available)": {
     "room": "Kitchen",
     "description": [
       "Spins, height adjustable, foot rest."

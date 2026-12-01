@@ -78,21 +78,6 @@ window.ITEMS = [
     "room": "Living room"
   },
   {
-    "id": "gold-floor-lamp",
-    "title": "Gold floor lamp",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/gold-floor-lamp.jpg?v=9b61fe8d",
-        "full": "images/full/gold-floor-lamp.jpg?v=c5576dbc",
-        "w": 512,
-        "h": 800
-      }
-    ],
-    "room": "Living room"
-  },
-  {
     "id": "ikea-bedroom-suite-wardrobe",
     "title": "IKEA Bedroom Suite + wardrobe",
     "sold": false,
@@ -107,8 +92,8 @@ window.ITEMS = [
       },
       {
         "label": "Collage",
-        "thumb": "images/thumb/ikea-bedroom-suite-wardrobe-collage.jpg?v=578c52f3",
-        "full": "images/full/ikea-bedroom-suite-wardrobe-collage.jpg?v=2a6e90c7",
+        "thumb": "images/thumb/ikea-bedroom-suite-wardrobe-collage.jpg?v=f168d428",
+        "full": "images/full/ikea-bedroom-suite-wardrobe-collage.jpg?v=fc794b5d",
         "w": 800,
         "h": 533
       },
@@ -136,12 +121,6 @@ window.ITEMS = [
         "title": "STORKLINTA",
         "items": [
           "Chest of 6 drawers, white, 140x50x75 cm"
-        ]
-      },
-      {
-        "title": "2 x MALM",
-        "items": [
-          "Chest of 2 drawers, white, 40x55 cm"
         ]
       },
       {
@@ -173,7 +152,7 @@ window.ITEMS = [
     ],
     "room": "Bedroom",
     "cover": {
-      "thumb": "images/thumb/ikea-bedroom-suite-wardrobe-cover.jpg?v=578c52f3",
+      "thumb": "images/thumb/ikea-bedroom-suite-wardrobe-cover.jpg?v=f168d428",
       "w": 800,
       "h": 533
     }
@@ -232,39 +211,6 @@ window.ITEMS = [
     ],
     "description": [
       "High bed frame, white/Luröy, 160x200 cm. In very good condition.",
-      "Photos shown are IKEA stock images."
-    ],
-    "room": "Bedroom"
-  },
-  {
-    "id": "ikea-malm-chest-of-2-drawers-x2",
-    "title": "IKEA MALM chest of 2 drawers (X2)",
-    "sold": false,
-    "photos": [
-      {
-        "label": "IKEA photo 1",
-        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-1.jpg?v=7106fbee",
-        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-1.jpg?v=3154f3db",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "IKEA photo 2",
-        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-2.jpg?v=84667b13",
-        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-2.jpg?v=81afac5c",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "IKEA photo 3",
-        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-3.jpg?v=0224b5c0",
-        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-3.jpg?v=36116197",
-        "w": 800,
-        "h": 800
-      }
-    ],
-    "description": [
-      "Two available. White, 40x55 cm. In very good condition.",
       "Photos shown are IKEA stock images."
     ],
     "room": "Bedroom"
@@ -610,14 +556,14 @@ window.ITEMS = [
     ]
   },
   {
-    "id": "stools-height-adjustable-six-available",
-    "title": "Stools - height adjustable (six available)",
+    "id": "stools-height-adjustable-five-available",
+    "title": "Stools - height adjustable (five available)",
     "sold": false,
     "photos": [
       {
         "label": "",
-        "thumb": "images/thumb/stools-height-adjustable-six-available.jpg?v=bfe908e5",
-        "full": "images/full/stools-height-adjustable-six-available.jpg?v=23b30ab1",
+        "thumb": "images/thumb/stools-height-adjustable-five-available.jpg?v=bfe908e5",
+        "full": "images/full/stools-height-adjustable-five-available.jpg?v=23b30ab1",
         "w": 740,
         "h": 800
       }
@@ -626,35 +572,6 @@ window.ITEMS = [
       "Spins, height adjustable, foot rest."
     ],
     "room": "Kitchen"
-  },
-  {
-    "id": "table-lamp-wicker",
-    "title": "Table lamp wicker",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/table-lamp-wicker.jpg?v=7d16e9d8",
-        "full": "images/full/table-lamp-wicker.jpg?v=4cbab72e",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "room": "Bedroom"
-  },
-  {
-    "id": "table-lamps-x2",
-    "title": "Table lamps (X2)",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/table-lamps-x2.jpg?v=48ba5069",
-        "full": "images/full/table-lamps-x2.jpg?v=e9b31519",
-        "w": 600,
-        "h": 800
-      }
-    ]
   },
   {
     "id": "tall-mirror-not-glass",
@@ -749,6 +666,21 @@ window.ITEMS = [
     "room": "Living room"
   },
   {
+    "id": "gold-floor-lamp",
+    "title": "Gold floor lamp",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/gold-floor-lamp.jpg?v=9b61fe8d",
+        "full": "images/full/gold-floor-lamp.jpg?v=c5576dbc",
+        "w": 512,
+        "h": 800
+      }
+    ],
+    "room": "Living room"
+  },
+  {
     "id": "heavy-duty-gym-floor-tile-x6",
     "title": "Heavy duty gym floor tile (X6)",
     "sold": true,
@@ -812,6 +744,39 @@ window.ITEMS = [
       }
     ],
     "room": "Kitchen"
+  },
+  {
+    "id": "ikea-malm-chest-of-2-drawers-x2",
+    "title": "IKEA MALM chest of 2 drawers (X2)",
+    "sold": true,
+    "photos": [
+      {
+        "label": "IKEA photo 1",
+        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-1.jpg?v=7106fbee",
+        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-1.jpg?v=3154f3db",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "label": "IKEA photo 2",
+        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-2.jpg?v=84667b13",
+        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-2.jpg?v=81afac5c",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "label": "IKEA photo 3",
+        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-3.jpg?v=0224b5c0",
+        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-3.jpg?v=36116197",
+        "w": 800,
+        "h": 800
+      }
+    ],
+    "description": [
+      "Two available. White, 40x55 cm. In very good condition.",
+      "Photos shown are IKEA stock images."
+    ],
+    "room": "Bedroom"
   },
   {
     "id": "kettlebells-and-barbell-weight-set",
@@ -998,6 +963,35 @@ window.ITEMS = [
       }
     ],
     "room": "Bedroom"
+  },
+  {
+    "id": "table-lamp-wicker",
+    "title": "Table lamp wicker",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/table-lamp-wicker.jpg?v=7d16e9d8",
+        "full": "images/full/table-lamp-wicker.jpg?v=4cbab72e",
+        "w": 600,
+        "h": 800
+      }
+    ],
+    "room": "Bedroom"
+  },
+  {
+    "id": "table-lamps-x2",
+    "title": "Table lamps (X2)",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/table-lamps-x2.jpg?v=48ba5069",
+        "full": "images/full/table-lamps-x2.jpg?v=e9b31519",
+        "w": 600,
+        "h": 800
+      }
+    ]
   },
   {
     "id": "vacuum-cleaner",
