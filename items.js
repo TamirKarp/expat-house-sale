@@ -663,23 +663,17 @@ window.ITEMS = [
         "h": 800
       },
       {
-        "label": "IKEA photo 2",
-        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-2.jpg?v=84667b13",
-        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-2.jpg?v=81afac5c",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "IKEA photo 3",
-        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-ikea-photo-3.jpg?v=0224b5c0",
-        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-ikea-photo-3.jpg?v=36116197",
-        "w": 800,
+        "label": "Video",
+        "thumb": "images/thumb/ikea-malm-chest-of-2-drawers-x2-video.jpg?v=c928146e",
+        "full": "images/full/ikea-malm-chest-of-2-drawers-x2-video.jpg?v=cc64f493",
+        "video": "images/video/ikea-malm-chest-of-2-drawers-x2-video.mp4?v=8f72369a",
+        "w": 453,
         "h": 800
       }
     ],
     "description": [
       "Two available. White, 40x55 cm. In very good condition.",
-      "Photos shown are IKEA stock images."
+      "The photo is an IKEA stock image. The video shows the actual chest."
     ],
     "room": "Bedroom"
   },
