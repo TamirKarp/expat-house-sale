@@ -81,48 +81,6 @@
       "Six IKEA LACK wall shelves, white, with screws and brackets. In very good condition."
     ]
   },
-  "IKEA Bedroom Suite + wardrobe": {
-    "room": "Bedroom",
-    "cover": "IKEA Bedroom Suite + wardrobe.jpg",
-    "priceLabel": "Suggested",
-    "price": "AED 600 or nearest offer",
-    "description": [
-      "Everything is in very good condition.",
-      "Every piece is also listed on its own.",
-      {
-        "title": "STORKLINTA",
-        "items": [
-          "Chest of 6 drawers, white, 140x50x75 cm"
-        ]
-      },
-      {
-        "title": "MALM",
-        "items": [
-          "Bed frame, high, white/Luröy, 160x200 cm"
-        ]
-      },
-      {
-        "title": "Wardrobe",
-        "items": [
-          "PAX double wardrobe with ÅHEIM mirror door (804.100.55)",
-          "Tall wardrobe with pull out tie rack and drawer",
-          "193 cm tall and 100 cm wide"
-        ]
-      },
-      {
-        "title": "NISSEDAL",
-        "items": [
-          "Mirror, white, 40x150 cm"
-        ]
-      },
-      {
-        "title": "Floating shelves",
-        "items": [
-          "6 x IKEA LACK wall shelves, white, with screws and brackets"
-        ]
-      }
-    ]
-  },
   "Gold floor lamp": {
     "room": "Living room",
     "touchup": "strong"
