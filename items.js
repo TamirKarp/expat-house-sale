@@ -115,23 +115,17 @@ window.ITEMS = [
         "h": 800
       },
       {
-        "label": "IKEA photo 2",
-        "thumb": "images/thumb/ikea-malm-bed-frame-ikea-photo-2.jpg?v=fd207eda",
-        "full": "images/full/ikea-malm-bed-frame-ikea-photo-2.jpg?v=99ee3325",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "IKEA photo 3",
-        "thumb": "images/thumb/ikea-malm-bed-frame-ikea-photo-3.jpg?v=0168f811",
-        "full": "images/full/ikea-malm-bed-frame-ikea-photo-3.jpg?v=bf4c3ddd",
-        "w": 800,
+        "label": "Video",
+        "thumb": "images/thumb/ikea-malm-bed-frame-video.jpg?v=c928146e",
+        "full": "images/full/ikea-malm-bed-frame-video.jpg?v=cc64f493",
+        "video": "images/video/ikea-malm-bed-frame-video.mp4?v=8f72369a",
+        "w": 453,
         "h": 800
       }
     ],
     "description": [
       "High bed frame, white/Luröy, 160x200 cm. In very good condition.",
-      "Photos shown are IKEA stock images."
+      "The photo is an IKEA stock image. The video shows the actual bed frame."
     ],
     "room": "Bedroom"
   },
