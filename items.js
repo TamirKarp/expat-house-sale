@@ -347,31 +347,6 @@ window.ITEMS = [
     ]
   },
   {
-    "id": "rose-wood-and-cast-iron-bed-from-luckys-in-2025",
-    "title": "Rose wood and cast iron bed from Luckys in 2025",
-    "sold": false,
-    "photos": [
-      {
-        "label": "Bed",
-        "thumb": "images/thumb/rose-wood-and-cast-iron-bed-from-luckys-in-2025-bed.jpg?v=65f0cb3c",
-        "full": "images/full/rose-wood-and-cast-iron-bed-from-luckys-in-2025-bed.jpg?v=90aff687",
-        "w": 600,
-        "h": 800
-      },
-      {
-        "label": "Close up",
-        "thumb": "images/thumb/rose-wood-and-cast-iron-bed-from-luckys-in-2025-close-up.jpg?v=1a7de976",
-        "full": "images/full/rose-wood-and-cast-iron-bed-from-luckys-in-2025-close-up.jpg?v=ce2757dc",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "description": [
-      "205 x 210 cm."
-    ],
-    "room": "Bedroom"
-  },
-  {
     "id": "royalford-2-tier-steamer-large",
     "title": "Royalford 2-tier steamer - large",
     "sold": false,
