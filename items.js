@@ -16,20 +16,6 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
-    "id": "circular-mirror",
-    "title": "Circular mirror",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/circular-mirror.jpg?v=36addbac",
-        "full": "images/full/circular-mirror.jpg?v=7dd6f752",
-        "w": 600,
-        "h": 800
-      }
-    ]
-  },
-  {
     "id": "dutch-wooden-jungle-gym",
     "title": "Dutch wooden jungle gym",
     "sold": false,
@@ -43,21 +29,6 @@ window.ITEMS = [
       }
     ],
     "room": "Outdoor"
-  },
-  {
-    "id": "four-dining-chairs",
-    "title": "Four dining chairs",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/four-dining-chairs.jpg?v=c51b9c30",
-        "full": "images/full/four-dining-chairs.jpg?v=0897b5c4",
-        "w": 600,
-        "h": 800
-      }
-    ],
-    "room": "Kitchen"
   },
   {
     "id": "glass-top-large-coffee-table-with-drawer",
@@ -103,33 +74,6 @@ window.ITEMS = [
     "room": "Bedroom"
   },
   {
-    "id": "ikea-malm-bed-frame",
-    "title": "IKEA MALM bed frame",
-    "sold": false,
-    "photos": [
-      {
-        "label": "IKEA photo 1",
-        "thumb": "images/thumb/ikea-malm-bed-frame-ikea-photo-1.jpg?v=5ed04737",
-        "full": "images/full/ikea-malm-bed-frame-ikea-photo-1.jpg?v=6b3171b0",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "Video",
-        "thumb": "images/thumb/ikea-malm-bed-frame-video.jpg?v=c928146e",
-        "full": "images/full/ikea-malm-bed-frame-video.jpg?v=cc64f493",
-        "video": "images/video/ikea-malm-bed-frame-video.mp4?v=8f72369a",
-        "w": 453,
-        "h": 800
-      }
-    ],
-    "description": [
-      "High bed frame, white/Luröy, 160x200 cm. In very good condition.",
-      "The photo is an IKEA stock image. The video shows the actual bed frame."
-    ],
-    "room": "Bedroom"
-  },
-  {
     "id": "ikea-nissedal-mirror",
     "title": "IKEA NISSEDAL mirror",
     "sold": false,
@@ -165,54 +109,6 @@ window.ITEMS = [
       "PAX double wardrobe with ÅHEIM mirror door (804.100.55). In very good condition.",
       "Tall wardrobe with pull out tie rack and drawer.",
       "193 cm tall and 100 cm wide."
-    ],
-    "room": "Bedroom"
-  },
-  {
-    "id": "ikea-storklinta-chest-of-6-drawers",
-    "title": "IKEA STORKLINTA chest of 6 drawers",
-    "sold": false,
-    "photos": [
-      {
-        "label": "IKEA photo 1",
-        "thumb": "images/thumb/ikea-storklinta-chest-of-6-drawers-ikea-photo-1.jpg?v=c1b3ae18",
-        "full": "images/full/ikea-storklinta-chest-of-6-drawers-ikea-photo-1.jpg?v=6585d449",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "IKEA photo 2",
-        "thumb": "images/thumb/ikea-storklinta-chest-of-6-drawers-ikea-photo-2.jpg?v=f31e5343",
-        "full": "images/full/ikea-storklinta-chest-of-6-drawers-ikea-photo-2.jpg?v=2619da03",
-        "w": 800,
-        "h": 800
-      },
-      {
-        "label": "IKEA photo 3",
-        "thumb": "images/thumb/ikea-storklinta-chest-of-6-drawers-ikea-photo-3.jpg?v=362b62e5",
-        "full": "images/full/ikea-storklinta-chest-of-6-drawers-ikea-photo-3.jpg?v=34693461",
-        "w": 800,
-        "h": 800
-      }
-    ],
-    "description": [
-      "White, 140x50x75 cm. In very good condition.",
-      "Photos shown are IKEA stock images."
-    ],
-    "room": "Bedroom"
-  },
-  {
-    "id": "ikea-vihals-day-bed-00595086-with-afjall-foam-matt-30568642",
-    "title": "IKEA VIHALS Day Bed (00595086) with AFJALL foam matt (30568642)",
-    "sold": false,
-    "photos": [
-      {
-        "label": "",
-        "thumb": "images/thumb/ikea-vihals-day-bed-00595086-with-afjall-foam-matt-30568642.jpg?v=733b69c6",
-        "full": "images/full/ikea-vihals-day-bed-00595086-with-afjall-foam-matt-30568642.jpg?v=03d40cae",
-        "w": 800,
-        "h": 600
-      }
     ],
     "room": "Bedroom"
   },
@@ -540,6 +436,35 @@ window.ITEMS = [
     "room": "Living room"
   },
   {
+    "id": "circular-mirror",
+    "title": "Circular mirror",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/circular-mirror.jpg?v=36addbac",
+        "full": "images/full/circular-mirror.jpg?v=7dd6f752",
+        "w": 600,
+        "h": 800
+      }
+    ]
+  },
+  {
+    "id": "four-dining-chairs",
+    "title": "Four dining chairs",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/four-dining-chairs.jpg?v=c51b9c30",
+        "full": "images/full/four-dining-chairs.jpg?v=0897b5c4",
+        "w": 600,
+        "h": 800
+      }
+    ],
+    "room": "Kitchen"
+  },
+  {
     "id": "gold-floor-lamp",
     "title": "Gold floor lamp",
     "sold": true,
@@ -620,6 +545,33 @@ window.ITEMS = [
     "room": "Kitchen"
   },
   {
+    "id": "ikea-malm-bed-frame",
+    "title": "IKEA MALM bed frame",
+    "sold": true,
+    "photos": [
+      {
+        "label": "IKEA photo 1",
+        "thumb": "images/thumb/ikea-malm-bed-frame-ikea-photo-1.jpg?v=5ed04737",
+        "full": "images/full/ikea-malm-bed-frame-ikea-photo-1.jpg?v=6b3171b0",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "label": "Video",
+        "thumb": "images/thumb/ikea-malm-bed-frame-video.jpg?v=c928146e",
+        "full": "images/full/ikea-malm-bed-frame-video.jpg?v=cc64f493",
+        "video": "images/video/ikea-malm-bed-frame-video.mp4?v=8f72369a",
+        "w": 453,
+        "h": 800
+      }
+    ],
+    "description": [
+      "High bed frame, white/Luröy, 160x200 cm. In very good condition.",
+      "The photo is an IKEA stock image. The video shows the actual bed frame."
+    ],
+    "room": "Bedroom"
+  },
+  {
     "id": "ikea-malm-chest-of-2-drawers-x2",
     "title": "IKEA MALM chest of 2 drawers (X2)",
     "sold": true,
@@ -643,6 +595,54 @@ window.ITEMS = [
     "description": [
       "Two available. White, 40x55 cm. In very good condition.",
       "The photo is an IKEA stock image. The video shows the actual chest."
+    ],
+    "room": "Bedroom"
+  },
+  {
+    "id": "ikea-storklinta-chest-of-6-drawers",
+    "title": "IKEA STORKLINTA chest of 6 drawers",
+    "sold": true,
+    "photos": [
+      {
+        "label": "IKEA photo 1",
+        "thumb": "images/thumb/ikea-storklinta-chest-of-6-drawers-ikea-photo-1.jpg?v=c1b3ae18",
+        "full": "images/full/ikea-storklinta-chest-of-6-drawers-ikea-photo-1.jpg?v=6585d449",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "label": "IKEA photo 2",
+        "thumb": "images/thumb/ikea-storklinta-chest-of-6-drawers-ikea-photo-2.jpg?v=f31e5343",
+        "full": "images/full/ikea-storklinta-chest-of-6-drawers-ikea-photo-2.jpg?v=2619da03",
+        "w": 800,
+        "h": 800
+      },
+      {
+        "label": "IKEA photo 3",
+        "thumb": "images/thumb/ikea-storklinta-chest-of-6-drawers-ikea-photo-3.jpg?v=362b62e5",
+        "full": "images/full/ikea-storklinta-chest-of-6-drawers-ikea-photo-3.jpg?v=34693461",
+        "w": 800,
+        "h": 800
+      }
+    ],
+    "description": [
+      "White, 140x50x75 cm. In very good condition.",
+      "Photos shown are IKEA stock images."
+    ],
+    "room": "Bedroom"
+  },
+  {
+    "id": "ikea-vihals-day-bed-00595086-with-afjall-foam-matt-30568642",
+    "title": "IKEA VIHALS Day Bed (00595086) with AFJALL foam matt (30568642)",
+    "sold": true,
+    "photos": [
+      {
+        "label": "",
+        "thumb": "images/thumb/ikea-vihals-day-bed-00595086-with-afjall-foam-matt-30568642.jpg?v=733b69c6",
+        "full": "images/full/ikea-vihals-day-bed-00595086-with-afjall-foam-matt-30568642.jpg?v=03d40cae",
+        "w": 800,
+        "h": 600
+      }
     ],
     "room": "Bedroom"
   },
